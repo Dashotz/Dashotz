@@ -1,385 +1,206 @@
-<h1 align="center">Hi, I'm Dashotz</h1>
+<h1 align="center">Hi, I'm Francis (Dashotz)</h1>
+
+<p align="center">
+  <strong>Technical Support Engineer &amp; Full-Stack Developer</strong><br />
+  Building modern web applications, desktop utilities, and reliable IT systems from Cavite, Philippines.
+</p>
 
 <div align="center">
 
-![Developer](https://img.shields.io/badge/Developer-000000?style=for-the-badge&logo=gnome-terminal&logoColor=white) ![Full Stack](https://img.shields.io/badge/Full%20Stack-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Technical](https://img.shields.io/badge/Technical-000000?style=for-the-badge&logo=rotary-international&logoColor=white) ![Software/Hardware](https://img.shields.io/badge/Software%2FHardware-FF6B6B?style=for-the-badge&logo=visual-studio&logoColor=white&labelColor=00D4AA) ![AI](https://img.shields.io/badge/AI-000000?style=for-the-badge&logo=openai&logoColor=white) ![Enthusiast](https://img.shields.io/badge/Enthusiast-FFD700?style=for-the-badge&logo=fire&logoColor=black)
+![Full-Stack Developer](https://img.shields.io/badge/Full--Stack%20Developer-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Technical Support](https://img.shields.io/badge/IT%20%26%20Systems%20Support-0F172A?style=for-the-badge&logo=windows&logoColor=38BDF8)
+![AI Code Evaluation](https://img.shields.io/badge/AI%20Code%20Evaluation-1E1B4B?style=for-the-badge&logo=openai&logoColor=white)
 
-## Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dashotz14@gmail.com) 
+### Connect With Me
 
-# Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-FF6B6B?style=for-the-badge&logo=rest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-frncszxc.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frncszxc/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:frncsgerard02@gmail.com)
 
-# GitHub Stats:
-[![GitHub Streak](https://nirzak-streak-stats.vercel.app?user=Dashotz&theme=radical)](https://git.io/streak-stats)
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dashotz&radius=16&theme=redical&area=true&order=5" height="300" alt="activity-graph graph"  />
 </div>
 
-## Featured Projects
+---
+
+<h2 align="center">Tech Stack</h2>
+
+<div align="center">
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Tools & Deployment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+</div>
+
+---
+
+<h2 align="center">GitHub Stats</h2>
+
+<div align="center">
+
+  <a href="https://github.com/Dashotz">
+    <img src="https://github-readme-stats.vercel.app/api?username=Dashotz&show_icons=true&theme=radical&hide_border=true" height="175" alt="GitHub Stats" />
+  </a>
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=Dashotz&theme=radical&hide_border=true" height="175" alt="GitHub Streak" />
+  </a>
+
+  <br />
+
+  <a href="https://github.com/Dashotz">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dashotz&theme=radical" alt="GitHub Contribution Activity Graph" />
+  </a>
+
+</div>
+
+---
+
+<h2 align="center">Featured Projects</h2>
+
 <table>
   <tr>
     <td width="50%" valign="top">
-             <h3 align="center">Bacoor Test Webpages</h3>
-       <p align="center">
-         <a href="https://github.com/Dashotz/bacoor">
-           <img src="https://img.shields.io/badge/%20Code-6c757d?style=for-the-badge" alt="Code" />
-         </a>
-         <a href="https://github.com/Dashotz/bacoor">
-           <img src="https://img.shields.io/badge/%20Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-         </a>
-         <a href="https://github.com/Dashotz/bacoor">
-           <img src="https://img.shields.io/badge/%20PHP-777bb4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-         </a>
-         <a href="https://github.com/Dashotz/bacoor">
-           <img src="https://img.shields.io/badge/%20MySQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-         </a>
-       </p>
-       <p align="center">
-         Modern web application built with Laravel framework, featuring responsive design, database integration, and comprehensive testing capabilities.
-       </p>
-       <p align="center" style="margin-top: auto;">
-         <a href="https://github.com/Dashotz/bacoor">
-           <b>View Project</b>
-         </a>
-       </p>
+      <h3 align="center">Forma</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p align="center">
+        A lightweight, local-first, privacy-focused suite of 59 offline file, PDF, Office, image, audio, video, and developer tools for Windows and Android — with zero cloud uploads, zero tracking, and SHA-256 verified releases.
+      </p>
+      <p align="center">
+        <a href="https://www.localforma.com/"><b>Live Website</b></a> &nbsp;•&nbsp;
+        <a href="https://github.com/Dashotz/Forma"><b>Source Code</b></a> &nbsp;•&nbsp;
+        <a href="https://github.com/Dashotz/forma-releases/releases"><b>Releases</b></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">ECOMMERCE-F</h3>
+      <h3 align="center">GFS Movement Apparel</h3>
       <p align="center">
-        <a href="https://github.com/Dashotz/ecommerce-f">
-          <img src="https://img.shields.io/badge/%20Code-6c757d?style=for-the-badge" alt="Code" />
-        </a>
-        <a href="https://github.com/Dashotz/ecommerce-f">
-          <img src="https://img.shields.io/badge/%20PHP-777bb4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-        </a>
-        <a href="https://github.com/Dashotz/ecommerce-f">
-          <img src="https://img.shields.io/badge/%20DB-17a2b8?style=for-the-badge" alt="Database" />
-        </a>
-        <a href="https://github.com/Dashotz/ecommerce-f">
-          <img src="https://img.shields.io/badge/%20MySQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-        </a>
+        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
       </p>
-             <p align="center">
-         A dynamic e-commerce system developed with PHP, MySQL, and HTML/CSS, offering core tools needed to manage and operate an online store.
-       </p>
-       <p align="center" style="margin-top: auto;">
-          <a href="https://github.com/Dashotz/ecommerce-f">
-           <b>View Project</b>
-         </a>
-       </p>
+      <p align="center">
+        Official website for a custom sportswear and sublimation uniform manufacturer in Bacoor, Cavite, featuring an interactive 3D uniform preview studio, package pricing, a 5-step production showcase, and ready-to-order catalog.
+      </p>
+      <p align="center">
+        <a href="https://gfsmovementapparel.vercel.app/"><b>Live Website</b></a>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-             <h3 align="center">RFID</h3>
-       <p align="center">
-         <a href="https://github.com/Dashotz/rfid">
-           <img src="https://img.shields.io/badge/%20Code-6c757d?style=for-the-badge" alt="Code" />
-         </a>
-         <a href="https://github.com/Dashotz/rfid">
-           <img src="https://img.shields.io/badge/%20Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-         </a>
-         <a href="https://github.com/Dashotz/rfid">
-           <img src="https://img.shields.io/badge/%20PHP-777bb4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-         </a>
-         <a href="https://github.com/Dashotz/rfid">
-           <img src="https://img.shields.io/badge/%20HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-         </a>
-         <a href="https://github.com/Dashotz/rfid">
-           <img src="https://img.shields.io/badge/%20CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-         </a>
-         <a href="https://github.com/Dashotz/rfid">
-           <img src="https://img.shields.io/badge/%20JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-         </a>
-       </p>
-       <p align="center">
-         RFID-based identification system built with Arduino hardware integration, PHP backend, and modern web interface using HTML, CSS, and JavaScript.
-       </p>
-       <p align="center" style="margin-top: auto;">
-         <a href="https://github.com/Dashotz/rfid">
-           <b>View Project</b>
-         </a>
-       </p>
+      <h3 align="center">Imus United Football Club</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+      </p>
+      <p align="center">
+        Official website for Imus United Football Club built with Next.js and Supabase, featuring smooth Framer Motion animations, 3D graphics, a public event system with attendance tracking, and an operations admin dashboard.
+      </p>
+      <p align="center">
+        <a href="https://iufc.netlify.app"><b>Live Website</b></a> &nbsp;•&nbsp;
+        <a href="https://github.com/Dashotz/IUFC"><b>Source Code</b></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">LMS-STTMS</h3>
+      <h3 align="center">ClinicSync</h3>
       <p align="center">
-        <a href="https://github.com/Dashotz/lms-sttms">
-          <img src="https://img.shields.io/badge/%20JS-f7df1e?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-        </a>
-        <a href="https://github.com/Dashotz/lms-sttms">
-          <img src="https://img.shields.io/badge/%20Code-6c757d?style=for-the-badge" alt="Code" />
-        </a>
-        <a href="https://github.com/Dashotz/lms-sttms">
-          <img src="https://img.shields.io/badge/%20JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-        </a>
-        <a href="https://github.com/Dashotz/lms-sttms">
-          <img src="https://img.shields.io/badge/%20Stack-e83e8c?style=for-the-badge" alt="Stack" />
-        </a>
-        <a href="https://github.com/Dashotz/lms-sttms">
-          <img src="https://img.shields.io/badge/%20MERN-00d4aa?style=for-the-badge" alt="MERN" />
-        </a>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       </p>
-             <p align="center">
-         Learning Management System built with modern web technologies including JavaScript, Node.js, Express, and MongoDB.
-       </p>
-                       <p align="center" style="margin-top: auto;">
-          <a href="https://github.com/Dashotz/lms-sttms">
-            <b>View Project</b>
-          </a>
-        </p>
+      <p align="center">
+        A dental practice management platform built for digital patient records, appointment scheduling, and real-time clinic analytics, unified in a clean modern dashboard.
+      </p>
+      <p align="center">
+        <a href="https://clinicsync-snowy.vercel.app"><b>Live Website</b></a> &nbsp;•&nbsp;
+        <a href="https://github.com/Dashotz/clinicsync1"><b>Source Code</b></a>
+      </p>
     </td>
   </tr>
 </table>
 
-<p align="center"> 
-  <a href="https://github.com/Dashotz">
-    <img src="https://img.shields.io/badge/%20VIEW%20ALL%20PROJECTS-007bff?style=for-the-badge" alt="View All Projects" />
+<p align="center">
+  <a href="https://portfolio-frncszxc.vercel.app">
+    <img src="https://img.shields.io/badge/View%20Full%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Full Portfolio" />
+  </a>
+  <a href="https://github.com/Dashotz?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20All%20Repositories-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="View All Repositories" />
   </a>
 </p>
 
-## Live Websites (Lifetime Hosting)
+---
 
-<div align="center">
-  <p><strong>I maintain 4 live websites on my lifetime hosting account!</strong></p>
-</div>
+<h2 align="center">What I Do &amp; Experience</h2>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-             <h3 align="center">CamerinoHub</h3>
-       <p align="center">
-                   <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20Live%20Website-00d4aa?style=for-the-badge" alt="Live Website" />
-          </a>
-          <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20PHP-777bb4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-          </a>
-          <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-          </a>
-          <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-          </a>
-          <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-          </a>
-          <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-          </a>
-          <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20MySQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-          </a>
-          <a href="https://camerinohub.helioho.st">
-            <img src="https://img.shields.io/badge/%20HelioHost-FF6B35?style=for-the-badge" alt="HelioHost" />
-          </a>
-        </p>
-        <p align="center">
-          A comprehensive web-based Learning Management System designed to streamline educational processes and enhance role-based school operations, developed as a robust, pure PHP-based solution for Gov D.M. Camerino High School.
-        </p>
-        <p align="center">
-          <a href="https://camerinohub.helioho.st">
-            <b>Visit Website</b>
-          </a>
-        </p>
+    <td width="33%" valign="top">
+      <h3 align="center">Full-Stack Development</h3>
+      <p align="center">
+        Building responsive web applications and local-first tools with Next.js, React, TypeScript, Laravel, Node.js, and Supabase.
+      </p>
     </td>
-    <td width="50%" valign="top">
-                           <h3 align="center">St. Thomas More School</h3>
-       <p align="center">
-                   <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20Live%20Website-00d4aa?style=for-the-badge" alt="Live Website" />
-          </a>
-          <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20PHP-777bb4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-          </a>
-          <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-          </a>
-          <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-          </a>
-          <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-          </a>
-          <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-          </a>
-          <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20MySQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-          </a>
-          <a href="https://stthomasmore.helioho.st">
-            <img src="https://img.shields.io/badge/%20HelioHost-FF6B35?style=for-the-badge" alt="HelioHost" />
-          </a>
-        </p>
-        <p align="center">
-          An academic website developed for St. Thomas More School, featuring essential functions for information sharing, student access, and school updates.
-        </p>
-        <p align="center">
-          <a href="https://stthomasmore.helioho.st">
-            <b>Visit Website</b>
-          </a>
-        </p>
+    <td width="33%" valign="top">
+      <h3 align="center">IT &amp; Systems Support</h3>
+      <p align="center">
+        Managing Active Directory, workstation deployments, network configuration, PC hardware repair, and ISO IT documentation.
+      </p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-             <h3 align="center">Weather App</h3>
-       <p align="center">
-                   <a href="#">
-            <img src="https://img.shields.io/badge/%20Live%20Website-00d4aa?style=for-the-badge" alt="Live Website" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20REST%20API-FF6B6B?style=for-the-badge&logo=rest&logoColor=white" alt="REST API" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20HelioHost-FF6B35?style=for-the-badge" alt="HelioHost" />
-          </a>
-        </p>
-        <p align="center">
-          A modern weather application providing real-time weather forecasts, interactive maps, and detailed meteorological data with a clean and intuitive user interface.
-        </p>
-        <p align="center">
-          <a href="https://dashotz.github.io/weather/">
-            <b>Visit Website</b>
-          </a>
-        </p>
-    </td>
-    <td width="50%" valign="top">
-                           <h3 align="center">Social Media Management</h3>
-       <p align="center">
-                   <a href="#">
-            <img src="https://img.shields.io/badge/%20Live%20Website-00d4aa?style=for-the-badge" alt="Live Website" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20REST%20API-FF6B6B?style=for-the-badge&logo=rest&logoColor=white" alt="REST API" />
-          </a>
-          <a href="#">
-            <img src="https://img.shields.io/badge/%20HelioHost-FF6B35?style=for-the-badge" alt="HelioHost" />
-          </a>
-        </p>
-        <p align="center">
-          Comprehensive social media management platform for scheduling posts, analyzing engagement metrics, and managing multiple social media accounts from a single dashboard.
-        </p>
-        <p align="center">
-          <a href="https://dashotz.github.io/Social_Media_Dashboard/">
-            <b>Visit Website</b>
-          </a>
-        </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-             <h3 align="center">Imus United Football Club - Official Website</h3>
-       <p align="center">
-                   <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20Live%20Website-00d4aa?style=for-the-badge" alt="Live Website" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20Next.js%2014-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
-          </a>
-          <a href="https://iufc.netlify.app">
-            <img src="https://img.shields.io/badge/%20Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-          </a>
-        </p>
-        <p align="center">
-          A modern, animated website for Imus United Football Club built with Next.js, featuring smooth animations, team information, events, and comprehensive admin dashboard with Supabase backend.
-        </p>
-        <p align="center">
-          <a href="https://iufc.netlify.app">
-            <b>Visit Website</b>
-          </a>
-        </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-             <h3 align="center">Marci Metzger - The Ridge Realty Group</h3>
-       <p align="center">
-                   <a href="https://paruhmprealtor.netlify.app">
-            <img src="https://img.shields.io/badge/%20Live%20Website-00d4aa?style=for-the-badge" alt="Live Website" />
-          </a>
-          <a href="https://paruhmprealtor.netlify.app">
-            <img src="https://img.shields.io/badge/%20React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-          </a>
-          <a href="https://paruhmprealtor.netlify.app">
-            <img src="https://img.shields.io/badge/%20Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-          </a>
-          <a href="https://paruhmprealtor.netlify.app">
-            <img src="https://img.shields.io/badge/%20Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-          </a>
-          <a href="https://paruhmprealtor.netlify.app">
-            <img src="https://img.shields.io/badge/%20Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-          </a>
-          <a href="https://paruhmprealtor.netlify.app">
-            <img src="https://img.shields.io/badge/%20React%20Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="React Leaflet" />
-          </a>
-          <a href="https://paruhmprealtor.netlify.app">
-            <img src="https://img.shields.io/badge/%20Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-          </a>
-        </p>
-        <p align="center">
-          A modern, professional real estate website for Marci Metzger, Pahrump Realtor with nearly 3 decades of experience, featuring property listings, advanced search, and interactive maps.
-        </p>
-        <p align="center">
-          <a href="https://paruhmprealtor.netlify.app">
-            <b>Visit Website</b>
-          </a>
-        </p>
+    <td width="33%" valign="top">
+      <h3 align="center">AI Code Evaluation</h3>
+      <p align="center">
+        Reviewing AI-generated code for accuracy, security, and performance, and authoring RLHF feedback and prompts for LLM training.
+      </p>
     </td>
   </tr>
 </table>
 
+| Role | Organization | Period |
+| :--- | :--- | :---: |
+| **Technical / Software Support Engineer** | St. Dominic Medical Center | 2026 – Present |
+| **Subject Matter Expert (AI Code Evaluation)** | Alignerr | 2025 – 2026 |
+| **Web Developer (Full-Stack)** | City Government of Bacoor | 2025 – 2026 |
+| **Freelance Full-Stack Developer & IT Support** | Self-Employed | 2020 – 2024 |
+
 <div align="center">
-  <p><strong>Hosted on my lifetime hosting account with 99.9% uptime guarantee</strong></p>
+  <sub>BS in Information Technology — Cavite State University - Imus Campus (Cum Laude, 2025) • Civil Service Professional Eligible (2026)</sub>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dashotz/Dashotz/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dashotz/Dashotz/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Dashotz/Dashotz/output/pacman-contribution-graph.svg">
-</picture>
+---
 
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dashotz/Dashotz/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dashotz/Dashotz/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Dashotz/Dashotz/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
