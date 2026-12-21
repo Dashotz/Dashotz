@@ -50,6 +50,11 @@
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
+**Currently Learning**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
+
 </div>
 
 ---
@@ -159,7 +164,7 @@
 
 ---
 
-<h2 align="center">What I Do &amp; Experience</h2>
+<h2 align="center">What I Do</h2>
 
 <table>
   <tr>
@@ -184,16 +189,13 @@
   </tr>
 </table>
 
-| Role | Organization | Period |
-| :--- | :--- | :---: |
-| **Technical / Software Support Engineer** | St. Dominic Medical Center | 2026 – Present |
-| **Subject Matter Expert (AI Code Evaluation)** | Alignerr | 2025 – 2026 |
-| **Web Developer (Full-Stack)** | City Government of Bacoor | 2025 – 2026 |
-| **Freelance Full-Stack Developer & IT Support** | Self-Employed | 2020 – 2024 |
+<h3 align="center">Currently Focused On</h3>
 
-<div align="center">
-  <sub>BS in Information Technology — Cavite State University - Imus Campus (Cum Laude, 2025) • Civil Service Professional Eligible (2026)</sub>
-</div>
+- **Building [Forma](https://www.localforma.com/)** — expanding a local-first, privacy-focused suite of offline file, media, and developer tools for Windows and Android.
+- **Learning Rust & Tauri** — exploring Rust and Tauri to build lightweight, native cross-platform desktop and mobile apps.
+- **Full-Stack Web Apps** — shipping fast, responsive products with Next.js, React, TypeScript, Tailwind CSS, and Supabase.
+- **Systems & Infrastructure** — keeping workstations, networks, and IT operations running smoothly.
+- **Open to Collaboration** — always up for interesting web projects, developer utilities, and freelance work. Check out my [portfolio](https://portfolio-frncszxc.vercel.app) or reach out via [email](mailto:frncsgerard02@gmail.com).
 
 ---
 
