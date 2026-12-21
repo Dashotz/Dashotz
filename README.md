@@ -50,7 +50,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-**Currently Learning**
+**Desktop & Mobile**
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
@@ -168,19 +168,27 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">Full-Stack Development</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">Full-Stack Web Development</h3>
       <p align="center">
-        Building responsive web applications and local-first tools with Next.js, React, TypeScript, Laravel, Node.js, and Supabase.
+        Building responsive web applications with Next.js, React, TypeScript, Laravel, Node.js, and Supabase.
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <h3 align="center">Desktop &amp; Mobile Apps</h3>
+      <p align="center">
+        Building lightweight, local-first cross-platform desktop and mobile applications with Rust and Tauri.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3 align="center">IT &amp; Systems Support</h3>
       <p align="center">
         Managing Active Directory, workstation deployments, network configuration, PC hardware repair, and ISO IT documentation.
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3 align="center">AI Code Evaluation</h3>
       <p align="center">
         Reviewing AI-generated code for accuracy, security, and performance, and authoring RLHF feedback and prompts for LLM training.
@@ -188,14 +196,6 @@
     </td>
   </tr>
 </table>
-
-<h3 align="center">Currently Focused On</h3>
-
-- **Building [Forma](https://www.localforma.com/)** — expanding a local-first, privacy-focused suite of offline file, media, and developer tools for Windows and Android.
-- **Learning Rust & Tauri** — exploring Rust and Tauri to build lightweight, native cross-platform desktop and mobile apps.
-- **Full-Stack Web Apps** — shipping fast, responsive products with Next.js, React, TypeScript, Tailwind CSS, and Supabase.
-- **Systems & Infrastructure** — keeping workstations, networks, and IT operations running smoothly.
-- **Open to Collaboration** — always up for interesting web projects, developer utilities, and freelance work. Check out my [portfolio](https://portfolio-frncszxc.vercel.app) or reach out via [email](mailto:frncsgerard02@gmail.com).
 
 ---
 
